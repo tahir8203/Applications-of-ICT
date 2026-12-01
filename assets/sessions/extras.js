@@ -68,7 +68,32 @@ const CASES = {
    answers:['Version history, comments, assigned tasks and a shared checklist show who did what and when.','Talk to the group calmly, assign clear tasks with deadlines in the doc, and inform the instructor if there is still no contribution.','Agree roles and deadlines at the start, use a shared task list, and meet briefly every week.']}
 };
 
+/* Session 3: live internet statistics and "see the internet" websites, inserted after "Internet versus Web". */
+const S3 = [
+ {k:'Live data', h:'⏱️ The Internet, right now', p:'Some websites show running counters of what happens online every second: internet users, Google searches, YouTube videos watched, Instagram photos uploaded, emails sent. Open one in class and watch the numbers climb.',
+  links:[['📈','Internet Live Stats','https://www.internetlivestats.com/','Running counters: internet users, websites, searches, YouTube views, Instagram photos, emails'],
+         ['⚡','One second on the internet','https://www.internetlivestats.com/one-second/','What happens online in just one second, shown visually'],
+         ['🌍','Worldometer','https://www.worldometers.info/','Live world counters, including internet users, emails and Google searches'],
+         ['🕐','Data Never Sleeps (Domo)','https://www.domo.com/data-never-sleeps','Yearly infographic: what happens on the internet every minute']],
+  tk:'These counters are estimates from statistical models, not exact live counts.',
+  psy:'Huge numbers are attention-grabbing. Notice how big, fast-moving numbers make a source feel authoritative — that is a persuasion effect, not evidence.',
+  n:'Open Internet Live Stats on the projector for 30–60 seconds and let students react. Then point out: the site still lists Google+ and Skype, which have shut down. Ask: "What does that tell you about how current these numbers are?" This leads into the CRAAP test later in this lecture (Currency). Never quote these numbers as exact facts.'},
+ {k:'Explore', h:'🔭 See the Internet for yourself', p:'The Internet is physical cables, data centres and billions of people. These free websites let you see it.',
+  links:[['🌊','Submarine Cable Map','https://www.submarinecablemap.com/','The undersea cables that carry internet data between countries — find the cables landing at Karachi'],
+         ['📡','Cloudflare Radar: Pakistan','https://radar.cloudflare.com/pk','Real internet traffic, outages and popular domains in Pakistan, measured by a large network'],
+         ['📊','DataReportal: Digital 2026 Pakistan','https://datareportal.com/reports/digital-2026-pakistan','Yearly report on internet, mobile and social media use in Pakistan'],
+         ['🕰️','Wayback Machine','https://web.archive.org/','See how a website looked years ago — try your university\'s website'],
+         ['🔥','Google Trends','https://trends.google.com/trends/','What people are searching for, by country and over time']],
+  tk:'The Internet is physical infrastructure; the Web is one service that runs on it.',
+  ex:'Search the Wayback Machine for a news website from 10 years ago. What has changed in design, speed and content?',
+  n:'Live demo: Submarine Cable Map → zoom to Karachi. Then Cloudflare Radar Pakistan → show the traffic graph (day/night pattern). Product features change; check each site loads before class.'},
+ {k:'Class challenge', h:'Internet scavenger hunt (10 minutes)', ic:'🕵️', pts:[['1.','Internet Live Stats: how many Google searches happen in one second (estimate)? Which listed service no longer exists?'],['2.','Submarine Cable Map: name two undersea cables that land in Pakistan.'],['3.','Cloudflare Radar: at what time of day is internet traffic in Pakistan lowest? Why might that be?'],['4.','Google Trends: compare two psychology topics (e.g. "anxiety" and "stress") in Pakistan over 5 years.'],['5.','Wayback Machine: find the oldest saved copy of your university\'s website. What year is it?']],
+  tk:'Report each answer with its source and the date you checked — numbers on the internet change constantly.',
+  n:'Groups of 3. Give 10 minutes, then take one answer per group. Award the fastest correct team. Answers will vary by date; reward correct use of the sources, not a fixed number.'}
+];
+
 (window.COURSE.sessions||[]).forEach(s=>{
+  if(s.id===3 && !s.slides.some(x=>x.links)){ const at=s.slides.findIndex(x=>/Internet versus Web/i.test(x.h)); s.slides.splice(at>=0?at+1:2, 0, ...S3); }
   if(SL[s.id] && !s.slides.some(x=>x.demo===SL[s.id].demo)) s.slides.push(SL[s.id]);
   if(CASES[s.id] && !s.case) s.case=CASES[s.id];
 });

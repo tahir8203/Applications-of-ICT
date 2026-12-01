@@ -29,6 +29,6 @@ Status as of 2026-11-19 (portal version 2.1).
 | Version 2.1 content: 14 new animations (94 total), 15 weekly case studies with model answers, AI & psychology unit (5 cheat sheets, 10 viva answers, Responsible AI use game) | ✅ | ✅ every unit, 512 slides of changed sessions and every new page opened at phone and desktop size, no errors |
 
 Notes
-- 1,009 slides in total across 32 units (auto-generated objectives, activity, summary and quiz slides included).
+- 1,012 slides in total across 32 units (auto-generated objectives, activity, summary and quiz slides included).
 - Product facts that change often (free storage sizes, wallet brands, platform features) are flagged for the instructor to confirm before class.
 - No official marks or grading weightage are invented anywhere.

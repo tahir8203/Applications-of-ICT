@@ -279,6 +279,10 @@ kbd{display:inline-block;font-family:'JetBrains Mono',ui-monospace,Consolas,mono
 .msgh{display:flex;gap:12px;align-items:flex-start;padding-bottom:12px;border-bottom:1px dashed var(--line)}.msgh small{display:block;color:var(--tx2);margin-top:2px}
 .msgb{font-size:17px;line-height:1.6;margin:14px 0;white-space:pre-wrap;overflow-wrap:anywhere}
 @media (max-width:520px){#aiB .btn{flex:1 1 100%}}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:12px 0}
+.lkc{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--tx);text-decoration:none;transition:transform .2s,border-color .2s}
+.lkc:hover,.lkc:focus-visible{border-color:var(--cy);transform:translateY(-2px)}
+.lkc .ic{font-size:26px;line-height:1}.lkc b{display:block;color:var(--cy)}.lkc small{display:block;color:var(--tx2);font-size:13px;margin-top:2px}
 .demo table.sheet{background:none;border:0;border-radius:0;padding:0;width:auto;max-height:none;overflow:visible;transform:none;transition:none;box-shadow:none}
 .btn.warn2{border-color:color-mix(in srgb,var(--warn) 60%,var(--line));flex:1}.card.case{border-left:4px solid var(--cy)}.fxl{font-family:ui-monospace,Consolas,monospace;background:var(--bg2);border:1px solid var(--line);padding:8px 10px;border-radius:8px}
 .btn.bad2{border-color:color-mix(in srgb,var(--bad) 60%,var(--line));flex:1}.btn.ok2{border-color:color-mix(in srgb,var(--ok) 60%,var(--line));flex:1}

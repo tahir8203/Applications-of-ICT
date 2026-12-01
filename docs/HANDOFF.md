@@ -153,3 +153,10 @@ Modelled on the Compiler Construction portal (same code base). What changed:
 - **Bug fixed:** the spreadsheet tables in demos used class `sheet`, which clashed with the portal pop-up style `.sheet` (Portal 2.0). Scoped reset `.demo table.sheet` added in `portal.css`.
 - Cache version is now `?v=21` / `ict-v21`. Totals: 32 units, **1,009 deck slides**, 94 animations.
 - Android: versionCode 3, versionName 2.1.0 (same package and key).
+
+## 13. Session 3 live-internet websites (1 Dec 2026)
+
+- Three slides added to Session 3 after "Internet versus Web" (in `assets/sessions/extras.js`): "The Internet, right now" (Internet Live Stats, its one-second page, Worldometer, Domo Data Never Sleeps), "See the Internet for yourself" (Submarine Cable Map, Cloudflare Radar Pakistan, DataReportal Digital 2026 Pakistan, Wayback Machine, Google Trends) and an "Internet scavenger hunt" class challenge.
+- New slide field `links:[[icon,title,url,description]]`, rendered as link cards by `body()` in `app.js` (styles `.links` / `.lkc` in `portal.css`). Links open in a new tab; in the Android app they open in the phone browser.
+- Teaching point in presenter notes: Internet Live Stats counters are model estimates (it still lists Google+ and Skype), which links to the CRAAP "Currency" check later in the lecture.
+- Cache version `?v=22` / `ict-v22`. Deck total 1,012 slides. Android 2.1.1 (versionCode 4).
